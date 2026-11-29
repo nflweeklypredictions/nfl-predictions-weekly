@@ -1209,7 +1209,6 @@
       "qb_watch": "LV's starting QB in the most recent game (F.Mendoza) differs from earlier this season (K.Cousins) -- trailing stats may not reflect the current starter.",
       "home_team_injuries": [
         "Derek Barnett (DE) listed as Out (Hamstring)",
-        "Raheim Sanders (RB) listed as Questionable (Hip)",
         "Denzel Boston (WR) listed as Questionable (Quadricep)",
         "Austin Barber (G) listed as Questionable (Knee)"
       ],
@@ -1223,7 +1222,7 @@
         "JJ Pegues (DT) listed as Questionable (Elbow)",
         "Tim Keenan III (DT) listed as Out (Knee)"
       ],
-      "home_qb_injury_alert": "Raheim Sanders listed as Questionable (Hip) on this week's official injury report."
+      "home_qb_injury_alert": null
     },
     {
       "home_team": "HOU",
@@ -1560,13 +1559,14 @@
         "Charvarius Ward (CB) listed as Out (Knee)",
         "Jerry Tillery (DT) listed as Out (Calf)",
         "Andrew Ogletree (TE) listed as Questionable (Knee)",
-        "Cam Taylor-Britt (CB) listed as Questionable (Groin)",
         "Will Mallory (TE) listed as Out (Hamstring)",
         "Jalen Travis (T) listed as Out (Knee)",
         "Seth McGowan (RB) listed as Out (Hamstring)"
       ],
       "away_team_injuries": [
-        "Shelby Harris (DT) listed as Out (Illness)"
+        "Shelby Harris (DT) listed as Out (Illness)",
+        "Elijah Campbell (S) listed as Out (Hamstring)",
+        "Andru Phillips (CB) listed as Questionable (Neck)"
       ]
     },
     {
@@ -1735,7 +1735,7 @@
         "Julius Brents (CB) listed as Out (Neck, Shoulder)"
       ],
       "away_team_injuries": [
-        "David Onyemata (DT) listed as Questionable (Abdomen)",
+        "David Onyemata (DT) listed as Out (Abdomen)",
         "Harrison Phillips (DT) listed as Questionable (Ankle)",
         "T'Vondre Sweat (DT) listed as Questionable (Knee)",
         "Omar Cooper Jr. (WR) listed as Out (Ankle, Groin)"
@@ -2776,8 +2776,22 @@
         "note": "Model margin is -3.5 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Christian Rozeboom (LB) listed as Questionable (Finger)",
+        "Antoine Winfield Jr. (S) listed as Out (Ankle)",
+        "SirVocea Dennis (LB) listed as Questionable (Back, Back)",
+        "Josh Hayes (CB) listed as Out (Knee)",
+        "Jalen McMillan (WR) listed as Questionable (Knee, Calf)",
+        "Elijah Simmons (DT) listed as Questionable (Concussion)",
+        "Benjamin Morrison (CB) listed as Out (Hamstring, Back)"
+      ],
+      "away_team_injuries": [
+        "Bobby Okereke (LB) listed as Out (Foot)",
+        "Feleipe Franks (TE) listed as Questionable (Wrist)",
+        "Patrick Jones II (LB) listed as Out (Ankle)",
+        "Thomas Incoom (LB) listed as Questionable (Calf)",
+        "Jonathon Brooks (RB) listed as Questionable (Groin)"
+      ]
     }
   ]
 }
