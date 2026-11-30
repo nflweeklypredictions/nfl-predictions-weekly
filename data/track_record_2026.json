@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 111,
-    "total": 168
+    "correct": 120,
+    "total": 177
   },
   "weeks": {
     "1": {
@@ -18,8 +18,8 @@
       "total": 13
     },
     "12": {
-      "correct": 2,
-      "total": 5
+      "correct": 11,
+      "total": 14
     },
     "2": {
       "correct": 9,
@@ -56,20 +56,20 @@
   },
   "teams": {
     "SEA": {
-      "correct": 5,
-      "total": 10
+      "correct": 6,
+      "total": 11
     },
     "NE": {
-      "correct": 8,
-      "total": 10
+      "correct": 9,
+      "total": 11
     },
     "LA": {
       "correct": 7,
       "total": 11
     },
     "SF": {
-      "correct": 7,
-      "total": 10
+      "correct": 8,
+      "total": 11
     },
     "CAR": {
       "correct": 6,
@@ -80,8 +80,8 @@
       "total": 11
     },
     "CIN": {
-      "correct": 7,
-      "total": 10
+      "correct": 8,
+      "total": 11
     },
     "TB": {
       "correct": 6,
@@ -92,28 +92,28 @@
       "total": 11
     },
     "NO": {
-      "correct": 5,
-      "total": 10
+      "correct": 6,
+      "total": 11
     },
     "HOU": {
-      "correct": 4,
-      "total": 10
+      "correct": 5,
+      "total": 11
     },
     "BUF": {
       "correct": 8,
       "total": 11
     },
     "IND": {
-      "correct": 9,
-      "total": 11
+      "correct": 10,
+      "total": 12
     },
     "BAL": {
-      "correct": 7,
-      "total": 11
+      "correct": 8,
+      "total": 12
     },
     "JAX": {
-      "correct": 7,
-      "total": 10
+      "correct": 8,
+      "total": 11
     },
     "CLE": {
       "correct": 5,
@@ -124,36 +124,36 @@
       "total": 11
     },
     "ATL": {
-      "correct": 6,
-      "total": 10
-    },
-    "TEN": {
-      "correct": 8,
-      "total": 10
-    },
-    "NYJ": {
       "correct": 7,
       "total": 11
     },
+    "TEN": {
+      "correct": 9,
+      "total": 11
+    },
+    "NYJ": {
+      "correct": 8,
+      "total": 12
+    },
     "LAC": {
-      "correct": 6,
-      "total": 10
+      "correct": 7,
+      "total": 11
     },
     "ARI": {
-      "correct": 8,
-      "total": 11
+      "correct": 9,
+      "total": 12
     },
     "LV": {
       "correct": 8,
       "total": 11
     },
     "MIA": {
-      "correct": 9,
-      "total": 10
+      "correct": 10,
+      "total": 11
     },
     "MIN": {
-      "correct": 6,
-      "total": 10
+      "correct": 7,
+      "total": 11
     },
     "GB": {
       "correct": 7,
@@ -164,12 +164,12 @@
       "total": 11
     },
     "WAS": {
-      "correct": 6,
-      "total": 10
+      "correct": 7,
+      "total": 11
     },
     "NYG": {
-      "correct": 5,
-      "total": 10
+      "correct": 6,
+      "total": 11
     },
     "DAL": {
       "correct": 7,
@@ -185,9 +185,9 @@
     }
   },
   "ats_overall": {
-    "wins": 82,
-    "losses": 80,
-    "pushes": 6
+    "wins": 85,
+    "losses": 84,
+    "pushes": 8
   },
   "ats_weeks": {
     "1": {
@@ -206,9 +206,9 @@
       "pushes": 0
     },
     "12": {
-      "wins": 3,
-      "losses": 1,
-      "pushes": 1
+      "wins": 6,
+      "losses": 5,
+      "pushes": 3
     },
     "2": {
       "wins": 6,
