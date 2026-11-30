@@ -2,7 +2,7 @@
   "season": 2026,
   "overall": {
     "correct": 120,
-    "total": 177
+    "total": 178
   },
   "weeks": {
     "1": {
@@ -19,7 +19,7 @@
     },
     "12": {
       "correct": 11,
-      "total": 14
+      "total": 15
     },
     "2": {
       "correct": 9,
@@ -117,7 +117,7 @@
     },
     "CLE": {
       "correct": 5,
-      "total": 10
+      "total": 11
     },
     "PIT": {
       "correct": 9,
@@ -145,7 +145,7 @@
     },
     "LV": {
       "correct": 8,
-      "total": 11
+      "total": 12
     },
     "MIA": {
       "correct": 10,
@@ -185,7 +185,7 @@
     }
   },
   "ats_overall": {
-    "wins": 85,
+    "wins": 86,
     "losses": 84,
     "pushes": 8
   },
@@ -206,7 +206,7 @@
       "pushes": 0
     },
     "12": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "pushes": 3
     },
