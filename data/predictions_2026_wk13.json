@@ -169,8 +169,17 @@
         "note": "Model margin is +2.8 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Coleman Shelton (C) listed as Out (Hamstring)"
+      ],
+      "away_team_injuries": [
+        "Jaylon Moore (T) listed as Out (Ankle)",
+        "Trey Smith (G) listed as Out (Ankle)",
+        "Joshua Ezeudu (G) listed as Questionable (Foot)",
+        "Jalen Royals (WR) listed as Out (Ankle)",
+        "Omarr Norman-Lott (DT) listed as Out (Not injury related - personal matter, Knee)",
+        "Peter Woods (DT) listed as Questionable (Neck, Ankle)"
+      ]
     },
     {
       "home_team": "ATL",
