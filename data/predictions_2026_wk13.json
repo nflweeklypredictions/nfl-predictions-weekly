@@ -352,7 +352,7 @@
       ],
       "away_team_injuries": [
         "DJ Wonnum (DE) listed as Questionable (Back)",
-        "Isiah Pacheco (RB) listed as Questionable (Back)",
+        "Isiah Pacheco (RB) listed as Out (Back)",
         "Malcolm Rodriguez (LB) listed as Out (Ankle)",
         "Brian Branch (S) listed as Questionable (Shoulder)",
         "Ennis Rakestraw Jr. (CB) listed as Out (Shoulder)",
@@ -699,13 +699,12 @@
       "home_team_injuries": [
         "Derek Barnett (DE) listed as Out (Hamstring)",
         "Malachi Corley (WR) listed as Out (Quadricep)",
-        "Harold Fannin Jr. (TE) listed as Questionable (Concussion)",
         "Denzel Boston (WR) listed as Questionable (Quadricep)"
       ],
       "away_team_injuries": [
         "Tee Higgins (WR) listed as Questionable (Hamstring)",
         "Joe Burrow (QB) listed as Questionable (Ankle)",
-        "Demetrius Knight Jr. (LB) listed as Questionable (Knee)"
+        "Demetrius Knight Jr. (LB) listed as Out (Knee)"
       ],
       "away_qb_injury_alert": "Joe Burrow listed as Questionable (Ankle) on this week's official injury report."
     },
@@ -2284,8 +2283,7 @@
         "Michael Pittman (WR) listed as Questionable (Foot)",
         "Brandin Echols (CB) listed as Out (Quadricep)",
         "Pat Freiermuth (TE) listed as Questionable (Illness)",
-        "Jack Sawyer (LB) listed as Out (Knee)",
-        "Gennings Dunker (G) listed as Questionable (Knee)"
+        "Jack Sawyer (LB) listed as Out (Knee)"
       ],
       "away_team_injuries": [
         "Danielle Hunter (DE) listed as Out (Hamstring)",
@@ -2456,8 +2454,21 @@
         "note": "Model margin is -2.1 points from the market line."
       },
       "qb_watch": "SEA's starting QB in the most recent game (S.Darnold) differs from earlier this season (D.Lock) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jarran Reed (DT) listed as Out (Toe)",
+        "Abraham Lucas (T) listed as Out (Ankle)",
+        "Anthony Bradford (G) listed as Out (Knee)",
+        "Jadarian Price (RB) listed as Out (Knee)"
+      ],
+      "away_team_injuries": [
+        "KaVontae Turpin (WR) listed as Out (Toe)",
+        "Jake Ferguson (TE) listed as Out (Knee, Ankle)",
+        "TJ Bass (G) listed as Out (Knee)",
+        "Jonathan Mingo (WR) listed as Out (Ankle)",
+        "Tyler Booker (G) listed as Questionable (Ankle)",
+        "LT Overton (DT) listed as Out (Shoulder)",
+        "Malachi Lawrence (LB) listed as Questionable (Ankle)"
+      ]
     }
   ]
 }
