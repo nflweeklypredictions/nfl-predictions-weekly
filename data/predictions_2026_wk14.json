@@ -169,8 +169,16 @@
         "note": "Model margin is +7.5 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Drake Maye (QB) listed as Out (Fibula)"
+      ],
+      "away_team_injuries": [
+        "Andrew Van Ginkel (LB) listed as Out (Shoulder)",
+        "Blake Cashman (LB) listed as Questionable (Back)",
+        "Isaiah Rodgers (CB) listed as Out (Thigh)",
+        "Myles Price (WR) listed as Out (Groin)"
+      ],
+      "home_qb_injury_alert": "Drake Maye listed as Out (Fibula) on this week's official injury report."
     },
     {
       "home_team": "BAL",
