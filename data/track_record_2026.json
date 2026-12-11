@@ -2,7 +2,7 @@
   "season": 2026,
   "overall": {
     "correct": 127,
-    "total": 193
+    "total": 194
   },
   "weeks": {
     "1": {
@@ -24,6 +24,10 @@
     "13": {
       "correct": 6,
       "total": 14
+    },
+    "14": {
+      "correct": 0,
+      "total": 1
     },
     "2": {
       "correct": 9,
@@ -65,7 +69,7 @@
     },
     "NE": {
       "correct": 9,
-      "total": 12
+      "total": 13
     },
     "LA": {
       "correct": 7,
@@ -157,7 +161,7 @@
     },
     "MIN": {
       "correct": 7,
-      "total": 12
+      "total": 13
     },
     "GB": {
       "correct": 8,
@@ -189,7 +193,7 @@
     }
   },
   "ats_overall": {
-    "wins": 93,
+    "wins": 94,
     "losses": 92,
     "pushes": 8
   },
@@ -217,6 +221,11 @@
     "13": {
       "wins": 6,
       "losses": 8,
+      "pushes": 0
+    },
+    "14": {
+      "wins": 1,
+      "losses": 0,
       "pushes": 0
     },
     "2": {
