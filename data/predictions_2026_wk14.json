@@ -339,8 +339,19 @@
         "note": "Model margin is +1.0 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Trey Hendrickson (LB) listed as Out (Elbow)",
+        "Rashod Bateman (WR) listed as Doubtful (Illness)",
+        "Bilhal Kone (CB) listed as Questionable (Quadricep)",
+        "Tyler Loop (K) listed as Questionable (Groin)",
+        "Olaivavega Ioane (G) listed as Questionable (Hand)"
+      ],
+      "away_team_injuries": [
+        "Chris Godwin Jr. (WR) listed as Questionable (Shoulder)",
+        "Justin Skule (T) listed as Out (Calf)",
+        "Antoine Winfield Jr. (S) listed as Out (Ankle)",
+        "Cody Mauch (G) listed as Questionable (Knee, Hamstring)"
+      ]
     },
     {
       "home_team": "CAR",
@@ -501,8 +512,21 @@
         "note": "Model margin is +4.4 points from the market line."
       },
       "qb_watch": "NO's starting QB in the most recent game (S.Rattler) differs from earlier this season (T.Shough) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Darren Waller (TE) listed as Questionable (Knee)",
+        "Feleipe Franks (TE) listed as Questionable (Wrist)",
+        "Patrick Jones II (LB) listed as Out (Ankle)",
+        "Ikem Ekwonu (T) listed as Questionable (Knee)"
+      ],
+      "away_team_injuries": [
+        "Carl Granderson (LB) listed as Questionable (Hip)",
+        "Martin Emerson (CB) listed as Out (Shin)",
+        "Charlie Smyth (K) listed as Questionable (Hip)",
+        "Tyler Shough (QB) listed as Out (Shoulder)",
+        "Barion Brown (WR) listed as Out (Knee)",
+        "CJ Donaldson (RB) listed as Out (Knee)"
+      ],
+      "away_qb_injury_alert": "Tyler Shough listed as Out (Shoulder) on this week's official injury report."
     },
     {
       "home_team": "CLE",
@@ -663,8 +687,20 @@
         "note": "Model margin is +0.9 points from the market line."
       },
       "qb_watch": "CLE's starting QB in the most recent game (S.Sanders) differs from earlier this season (D.Watson) -- trailing stats may not reflect the current starter. ATL's starting QB in the most recent game (A.Dalton) differs from earlier this season (M.Penix) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Mike Hall Jr. (DT) listed as Questionable (Ankle, Knee)",
+        "Quinshon Judkins (RB) listed as Out (Concussion)"
+      ],
+      "away_team_injuries": [
+        "Samson Ebukam (DE) listed as Questionable (Hamstring)",
+        "LaCale London (DT) listed as Out (Hip)",
+        "Kyle Pitts (TE) listed as Questionable (Foot)",
+        "Sydney Brown (S) listed as Questionable (Calf)",
+        "Gervon Dexter Sr. (DT) listed as Questionable (Knee)",
+        "Billy Bowman Jr. (CB) listed as Out (Hamstring)",
+        "Beaux Collins (WR) listed as Out (Concussion)",
+        "Cameron Williams (T) listed as Questionable (Illness)"
+      ]
     },
     {
       "home_team": "DET",
@@ -825,8 +861,24 @@
         "note": "Model margin is +7.8 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Joe Bachie (LB) listed as Out (Knee)",
+        "Penei Sewell (T) listed as Out (Knee)",
+        "Isiah Pacheco (RB) listed as Questionable (Back)",
+        "Tyler Lacy (DE) listed as Out (Shoulder)",
+        "Jahmyr Gibbs (RB) listed as Questionable (Ankle)",
+        "Ennis Rakestraw Jr. (CB) listed as Questionable (Shoulder)",
+        "Seth McLaughlin (C) listed as Questionable (Back)",
+        "Derrick Moore (DE) listed as Questionable (Ankle)"
+      ],
+      "away_team_injuries": [
+        "John Franklin-Myers (DE) listed as Questionable (Back, Foot)",
+        "Dan Moore Jr. (T) listed as Out (Biceps)",
+        "Truman Jones (DE) listed as Out (Hamstring)",
+        "Chandler Zavala (G) listed as Questionable (Hamstring)",
+        "Micah Robinson (CB) listed as Questionable (Illness)",
+        "Jackson Slater (G) listed as Questionable (Foot)"
+      ]
     },
     {
       "home_team": "MIA",
@@ -987,8 +1039,21 @@
         "note": "Model margin is +6.1 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Austin Jackson (T) listed as Doubtful (Elbow, Knee)",
+        "Malik Willis (QB) listed as Questionable (Groin)",
+        "Jared Wayne (WR) listed as Out (Quadricep)",
+        "Dante Trader Jr. (S) listed as Questionable (Groin, Quadricep)",
+        "Ollie Gordon II (RB) listed as Doubtful (Ankle)",
+        "Trey Moore (LB) listed as Doubtful (Ankle)"
+      ],
+      "away_team_injuries": [
+        "D'Andre Swift (RB) listed as Questionable (Knee)",
+        "Josh Blackwell (CB) listed as Out (Ankle)",
+        "Colston Loveland (TE) listed as Out (Knee)",
+        "Hayden Large (TE) listed as Questionable (Abdomen)"
+      ],
+      "home_qb_injury_alert": "Malik Willis listed as Questionable (Groin) on this week's official injury report."
     },
     {
       "home_team": "NYJ",
@@ -1149,8 +1214,16 @@
         "note": "Model margin is -1.7 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jamien Sherwood (LB) listed as Questionable (Toe)",
+        "Marcelino McCrary-Ball (LB) listed as Questionable (Ankle)",
+        "Blake Freeland (T) listed as Out (Back)",
+        "Malachi Moore (S) listed as Questionable (Knee)",
+        "Anez Cooper (G) listed as Questionable (Shoulder)"
+      ],
+      "away_team_injuries": [
+        "Eyioma Uwazurike (DE) listed as Questionable (Shoulder)"
+      ]
     },
     {
       "home_team": "PHI",
@@ -1311,8 +1384,22 @@
         "note": "Model margin is +2.9 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jonathan Jones (CB) listed as Out (Ankle)",
+        "Kenny Moore II (CB) listed as Questionable (Foot)",
+        "Dallas Goedert (TE) listed as Out (Shoulder)",
+        "Riq Woolen (CB) listed as Out (Quadricep)",
+        "Tank Bigsby (RB) listed as Questionable (Abdomen)",
+        "Kelee Ringo (CB) listed as Out (Hamstring)",
+        "Jeremiah Trotter Jr. (LB) listed as Out (Concussion, Elbow)"
+      ],
+      "away_team_injuries": [
+        "Arden Key (DE) listed as Out (Ankle)",
+        "Andrew Ogletree (TE) listed as Questionable (Knee)",
+        "Micheal Clemons (DE) listed as Questionable (Toe)",
+        "Will Mallory (TE) listed as Out (Hamstring)",
+        "Seth McGowan (RB) listed as Questionable (Hamstring)"
+      ]
     },
     {
       "home_team": "WAS",
@@ -1473,8 +1560,19 @@
         "note": "Model margin is +0.1 points from the market line."
       },
       "qb_watch": "WAS's starting QB in the most recent game (M.Mariota) differs from earlier this season (J.Daniels) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Charles Omenihu (DE) listed as Out (Calf)",
+        "Luke McCaffrey (WR) listed as Out (Neck)",
+        "Jordan Magee (LB) listed as Questionable (Ankle)",
+        "Antonio Williams (WR) listed as Out (Knee)"
+      ],
+      "away_team_injuries": [
+        "Trent Brown (T) listed as Out (Finger)",
+        "Jake Hansen (LB) listed as Out (Back)",
+        "Kayshon Boutte (WR) listed as Out (Hip)",
+        "Tank Dell (WR) listed as Questionable (Shoulder)",
+        "Aireontae Ersery (T) listed as Out (Groin)"
+      ]
     },
     {
       "home_team": "LV",
@@ -1635,8 +1733,18 @@
         "note": "Model margin is +4.1 points from the market line."
       },
       "qb_watch": "LAC's starting QB in the most recent game (J.Herbert) differs from earlier this season (D.Uiagalelei) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Darrell Luter Jr. (CB) listed as Out (Hamstring)",
+        "Brock Bowers (TE) listed as Questionable (Ankle)",
+        "JJ Pegues (DT) listed as Out (Elbow)"
+      ],
+      "away_team_injuries": [
+        "Daiyan Henley (LB) listed as Out (Knee)",
+        "Kimani Vidal (RB) listed as Out (Knee)",
+        "Theo Wease Jr. (WR) listed as Questionable (Groin)",
+        "Tre Harris (WR) listed as Questionable (Back)",
+        "Travis Burke (T) listed as Questionable (Shoulder)"
+      ]
     },
     {
       "home_team": "CIN",
@@ -1798,7 +1906,10 @@
       },
       "qb_watch": null,
       "home_team_injuries": [],
-      "away_team_injuries": []
+      "away_team_injuries": [
+        "L'Jarius Sneed (CB) listed as Out (Knee)",
+        "Omarr Norman-Lott (DT) listed as Out (Knee)"
+      ]
     },
     {
       "home_team": "SEA",
@@ -1959,8 +2070,17 @@
         "note": "Model margin is +2.0 points from the market line."
       },
       "qb_watch": "SEA's starting QB in the most recent game (S.Darnold) differs from earlier this season (D.Lock) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jarran Reed (DT) listed as Doubtful (Toe)",
+        "Michael Dickson (P) listed as Questionable (Not injury related - personal matter)",
+        "Quenton Nelson (G) listed as Questionable (Knee)",
+        "Abraham Lucas (T) listed as Out (Ankle)",
+        "Nehemiah Pritchett (CB) listed as Out (Hamstring)"
+      ],
+      "away_team_injuries": [
+        "Tyrone Tracy Jr. (RB) listed as Questionable (Hamstring)",
+        "Korie Black (CB) listed as Questionable (Groin)"
+      ]
     },
     {
       "home_team": "SF",
@@ -2121,8 +2241,17 @@
         "note": "Model margin is +1.2 points from the market line."
       },
       "qb_watch": "SF's starting QB in the most recent game (B.Purdy) differs from earlier this season (M.Jones) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Mike Evans (WR) listed as Questionable (Achilles)",
+        "Deebo Samuel Sr. (WR) listed as Questionable (Shoulder)",
+        "Dominick Puni (G) listed as Questionable (Knee)",
+        "Upton Stout (CB) listed as Questionable (Shoulder)"
+      ],
+      "away_team_injuries": [
+        "Myles Garrett (LB) listed as Questionable (Hamstring, Knee)",
+        "Josh Wallace (CB) listed as Doubtful (Hamstring)",
+        "Omar Speights (LB) listed as Out (Knee)"
+      ]
     },
     {
       "home_team": "GB",
@@ -2283,8 +2412,18 @@
         "note": "Model margin is +2.9 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Josh Jacobs (RB) listed as Questionable (Finger, Ankle)",
+        "Aaron Banks (G) listed as Questionable (Elbow, Shoulder)",
+        "Sean Rhyan (C) listed as Questionable (Ankle)",
+        "Jonathan Ford (DT) listed as Questionable (Calf)",
+        "Skyy Moore (WR) listed as Out (Rib)",
+        "Jacob Monk (C) listed as Questionable (Quadricep)",
+        "Collin Oliver (LB) listed as Out (Calf)"
+      ],
+      "away_team_injuries": [
+        "Greg Rousseau (LB) listed as Out (Knee)"
+      ]
     },
     {
       "home_team": "JAX",
