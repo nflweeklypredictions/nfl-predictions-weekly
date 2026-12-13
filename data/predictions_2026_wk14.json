@@ -2078,7 +2078,6 @@
         "Nehemiah Pritchett (CB) listed as Out (Hamstring)"
       ],
       "away_team_injuries": [
-        "Tyrone Tracy Jr. (RB) listed as Questionable (Hamstring)",
         "Korie Black (CB) listed as Questionable (Groin)"
       ]
     },
@@ -2584,8 +2583,16 @@
         "note": "Model margin is -0.6 points from the market line."
       },
       "qb_watch": "PIT's starting QB in the most recent game (M.Rudolph) differs from earlier this season (A.Rodgers) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Parker Washington (WR) listed as Out (Shoulder)",
+        "Bhayshul Tuten (RB) listed as Questionable (Ankle, Foot)"
+      ],
+      "away_team_injuries": [
+        "Rico Dowdle (RB) listed as Questionable (Concussion, Illness)",
+        "Brandin Echols (CB) listed as Out (Quadricep)",
+        "Jack Sawyer (LB) listed as Out (Knee)",
+        "Donte Kent (CB) listed as Out (Knee)"
+      ]
     }
   ]
 }
