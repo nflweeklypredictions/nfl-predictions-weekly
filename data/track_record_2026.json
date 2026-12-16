@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 134,
-    "total": 207
+    "correct": 135,
+    "total": 208
   },
   "weeks": {
     "1": {
@@ -26,8 +26,8 @@
       "total": 14
     },
     "14": {
-      "correct": 7,
-      "total": 14
+      "correct": 8,
+      "total": 15
     },
     "2": {
       "correct": 9,
@@ -120,16 +120,16 @@
       "total": 13
     },
     "JAX": {
-      "correct": 8,
-      "total": 12
+      "correct": 9,
+      "total": 13
     },
     "CLE": {
       "correct": 6,
       "total": 13
     },
     "PIT": {
-      "correct": 9,
-      "total": 12
+      "correct": 10,
+      "total": 13
     },
     "ATL": {
       "correct": 9,
@@ -194,7 +194,7 @@
   },
   "ats_overall": {
     "wins": 100,
-    "losses": 99,
+    "losses": 100,
     "pushes": 8
   },
   "ats_weeks": {
@@ -225,7 +225,7 @@
     },
     "14": {
       "wins": 7,
-      "losses": 7,
+      "losses": 8,
       "pushes": 0
     },
     "2": {
