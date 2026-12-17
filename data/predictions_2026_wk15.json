@@ -169,8 +169,20 @@
         "note": "Model margin is -4.7 points from the market line."
       },
       "qb_watch": "LAC's starting QB in the most recent game (J.Herbert) differs from earlier this season (D.Uiagalelei) -- trailing stats may not reflect the current starter. SF's starting QB in the most recent game (B.Purdy) differs from earlier this season (M.Jones) -- trailing stats may not reflect the current starter.",
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Derwin James (S) listed as Questionable (Hamstring)",
+        "Daiyan Henley (LB) listed as Out (Knee)",
+        "Kimani Vidal (RB) listed as Out (Knee)",
+        "Tre Harris (WR) listed as Questionable (Back)",
+        "Travis Burke (T) listed as Questionable (Shoulder)"
+      ],
+      "away_team_injuries": [
+        "Mike Evans (WR) listed as Questionable (Achilles)",
+        "Dre Greenlaw (LB) listed as Questionable (Neck)",
+        "Deebo Samuel Sr. (WR) listed as Questionable (Shoulder)",
+        "Deommodore Lenoir (CB) listed as Out (Knee)",
+        "Dominick Puni (G) listed as Questionable (Knee)"
+      ]
     },
     {
       "home_team": "PHI",
