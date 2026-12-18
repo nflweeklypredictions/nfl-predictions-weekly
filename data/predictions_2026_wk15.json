@@ -343,8 +343,22 @@
         "note": "Model margin is +1.3 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jonathan Jones (CB) listed as Questionable (Ankle)",
+        "Dallas Goedert (TE) listed as Out (Shoulder)",
+        "Riq Woolen (CB) listed as Out (Quadricep)",
+        "Kelee Ringo (CB) listed as Out (Hamstring)",
+        "Darius Cooper (WR) listed as Out (Knee)",
+        "Mac McWilliams (CB) listed as Questionable (Ankle)",
+        "Drew Kendall (C) listed as Questionable (Knee, Heel)"
+      ],
+      "away_team_injuries": [
+        "DeMarcus Lawrence (LB) listed as Out (Shoulder)",
+        "Jarran Reed (DT) listed as Questionable (Toe)",
+        "Ty Okada (S) listed as Out (Knee)",
+        "Zach Charbonnet (RB) listed as Questionable (Knee)",
+        "Nehemiah Pritchett (CB) listed as Out (Hamstring)"
+      ]
     },
     {
       "home_team": "BUF",
@@ -505,8 +519,19 @@
         "note": "Model margin is +2.3 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Greg Rousseau (LB) listed as Questionable (Knee)",
+        "Keleki Latu (TE) listed as Out (Thumb)"
+      ],
+      "away_team_injuries": [
+        "Cam Lewis (S) listed as Out (Ankle)",
+        "Coby Bryant (S) listed as Questionable (Knee)",
+        "Clark Phillips III (CB) listed as Out (Knee)",
+        "Austin Booker (DE) listed as Questionable (Oblique)",
+        "Colston Loveland (TE) listed as Out (Knee)",
+        "Ozzy Trapilo (T) listed as Out (Foot)",
+        "Hayden Large (TE) listed as Questionable (Abdomen)"
+      ]
     },
     {
       "home_team": "CAR",

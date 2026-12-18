@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 135,
-    "total": 208
+    "correct": 136,
+    "total": 209
   },
   "weeks": {
     "1": {
@@ -28,6 +28,10 @@
     "14": {
       "correct": 8,
       "total": 15
+    },
+    "15": {
+      "correct": 1,
+      "total": 1
     },
     "2": {
       "correct": 9,
@@ -76,8 +80,8 @@
       "total": 13
     },
     "SF": {
-      "correct": 10,
-      "total": 13
+      "correct": 11,
+      "total": 14
     },
     "CAR": {
       "correct": 8,
@@ -144,8 +148,8 @@
       "total": 13
     },
     "LAC": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "ARI": {
       "correct": 9,
@@ -194,7 +198,7 @@
   },
   "ats_overall": {
     "wins": 100,
-    "losses": 100,
+    "losses": 101,
     "pushes": 8
   },
   "ats_weeks": {
@@ -226,6 +230,11 @@
     "14": {
       "wins": 7,
       "losses": 8,
+      "pushes": 0
+    },
+    "15": {
+      "wins": 0,
+      "losses": 1,
       "pushes": 0
     },
     "2": {
