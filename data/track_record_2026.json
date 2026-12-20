@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 136,
-    "total": 209
+    "correct": 137,
+    "total": 210
   },
   "weeks": {
     "1": {
@@ -30,8 +30,8 @@
       "total": 15
     },
     "15": {
-      "correct": 1,
-      "total": 1
+      "correct": 2,
+      "total": 2
     },
     "2": {
       "correct": 9,
@@ -68,8 +68,8 @@
   },
   "teams": {
     "SEA": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "NE": {
       "correct": 9,
@@ -172,8 +172,8 @@
       "total": 13
     },
     "PHI": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "WAS": {
       "correct": 7,
@@ -197,7 +197,7 @@
     }
   },
   "ats_overall": {
-    "wins": 100,
+    "wins": 101,
     "losses": 101,
     "pushes": 8
   },
@@ -233,7 +233,7 @@
       "pushes": 0
     },
     "15": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1,
       "pushes": 0
     },
