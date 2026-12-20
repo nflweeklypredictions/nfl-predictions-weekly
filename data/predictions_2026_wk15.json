@@ -1749,9 +1749,7 @@
       "away_team_injuries": [
         "Arden Key (DE) listed as Out (Ankle)",
         "Andrew Ogletree (TE) listed as Out (Knee)",
-        "Micheal Clemons (DE) listed as Questionable (Toe)",
         "Will Mallory (TE) listed as Out (Hamstring)",
-        "Justin Walley (CB) listed as Questionable (Hip)",
         "Johnathan Edwards (CB) listed as Questionable (Illness)"
       ]
     },
@@ -2771,8 +2769,21 @@
         "note": "Model margin is -1.1 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "L'Jarius Sneed (CB) listed as Questionable (Knee)",
+        "Jaylon Moore (T) listed as Questionable (Ankle)",
+        "Jeffrey Bassa (LB) listed as Questionable (Ankle, Shoulder)",
+        "Omarr Norman-Lott (DT) listed as Questionable (Knee)",
+        "Bryson Eason (DT) listed as Questionable (Illness)"
+      ],
+      "away_team_injuries": [
+        "Tommy DeVito (QB) listed as Questionable (Chest)",
+        "DeMario Douglas (WR) listed as Questionable (Ankle, Hip)",
+        "Drake Maye (QB) listed as Out (Fibula)",
+        "TreVeyon Henderson (RB) listed as Questionable (Illness)",
+        "Caleb Lomu (T) listed as Out (Knee)"
+      ],
+      "away_qb_injury_alert": "Drake Maye listed as Out (Fibula) on this week's official injury report."
     }
   ]
 }
