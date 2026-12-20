@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 138,
-    "total": 211
+    "correct": 143,
+    "total": 219
   },
   "weeks": {
     "1": {
@@ -30,8 +30,8 @@
       "total": 15
     },
     "15": {
-      "correct": 3,
-      "total": 3
+      "correct": 8,
+      "total": 11
     },
     "2": {
       "correct": 9,
@@ -84,20 +84,20 @@
       "total": 14
     },
     "CAR": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "CHI": {
       "correct": 9,
       "total": 14
     },
     "CIN": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "TB": {
       "correct": 8,
-      "total": 13
+      "total": 14
     },
     "DET": {
       "correct": 11,
@@ -105,43 +105,43 @@
     },
     "NO": {
       "correct": 8,
-      "total": 13
+      "total": 14
     },
     "HOU": {
-      "correct": 5,
-      "total": 13
+      "correct": 6,
+      "total": 14
     },
     "BUF": {
       "correct": 9,
       "total": 14
     },
     "IND": {
-      "correct": 10,
-      "total": 13
+      "correct": 11,
+      "total": 14
     },
     "BAL": {
       "correct": 8,
-      "total": 13
+      "total": 14
     },
     "JAX": {
-      "correct": 9,
-      "total": 13
+      "correct": 10,
+      "total": 14
     },
     "CLE": {
-      "correct": 6,
-      "total": 13
+      "correct": 7,
+      "total": 14
     },
     "PIT": {
       "correct": 10,
-      "total": 13
+      "total": 14
     },
     "ATL": {
       "correct": 9,
-      "total": 13
+      "total": 14
     },
     "TEN": {
-      "correct": 10,
-      "total": 13
+      "correct": 11,
+      "total": 14
     },
     "NYJ": {
       "correct": 9,
@@ -160,16 +160,16 @@
       "total": 13
     },
     "MIA": {
-      "correct": 12,
-      "total": 13
+      "correct": 13,
+      "total": 14
     },
     "MIN": {
       "correct": 7,
       "total": 13
     },
     "GB": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "PHI": {
       "correct": 9,
@@ -177,11 +177,11 @@
     },
     "WAS": {
       "correct": 7,
-      "total": 13
+      "total": 14
     },
     "NYG": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "DAL": {
       "correct": 8,
@@ -197,8 +197,8 @@
     }
   },
   "ats_overall": {
-    "wins": 102,
-    "losses": 101,
+    "wins": 106,
+    "losses": 105,
     "pushes": 8
   },
   "ats_weeks": {
@@ -233,8 +233,8 @@
       "pushes": 0
     },
     "15": {
-      "wins": 2,
-      "losses": 1,
+      "wins": 6,
+      "losses": 5,
       "pushes": 0
     },
     "2": {
