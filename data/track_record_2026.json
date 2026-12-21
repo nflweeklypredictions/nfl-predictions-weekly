@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "overall": {
-    "correct": 143,
-    "total": 219
+    "correct": 146,
+    "total": 222
   },
   "weeks": {
     "1": {
@@ -30,8 +30,8 @@
       "total": 15
     },
     "15": {
-      "correct": 8,
-      "total": 11
+      "correct": 11,
+      "total": 14
     },
     "2": {
       "correct": 9,
@@ -76,8 +76,8 @@
       "total": 13
     },
     "LA": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "SF": {
       "correct": 11,
@@ -144,20 +144,20 @@
       "total": 14
     },
     "NYJ": {
-      "correct": 9,
-      "total": 13
+      "correct": 10,
+      "total": 14
     },
     "LAC": {
       "correct": 9,
       "total": 14
     },
     "ARI": {
-      "correct": 9,
-      "total": 13
+      "correct": 10,
+      "total": 14
     },
     "LV": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "MIA": {
       "correct": 13,
@@ -184,21 +184,21 @@
       "total": 14
     },
     "DAL": {
-      "correct": 8,
-      "total": 13
+      "correct": 9,
+      "total": 14
     },
     "KC": {
       "correct": 8,
       "total": 13
     },
     "DEN": {
-      "correct": 9,
-      "total": 13
+      "correct": 10,
+      "total": 14
     }
   },
   "ats_overall": {
-    "wins": 106,
-    "losses": 105,
+    "wins": 108,
+    "losses": 106,
     "pushes": 8
   },
   "ats_weeks": {
@@ -233,8 +233,8 @@
       "pushes": 0
     },
     "15": {
-      "wins": 6,
-      "losses": 5,
+      "wins": 8,
+      "losses": 6,
       "pushes": 0
     },
     "2": {
