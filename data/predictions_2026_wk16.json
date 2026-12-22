@@ -168,7 +168,9 @@
         "confidence": 2,
         "note": "Model margin is +0.8 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "CHI",
@@ -328,7 +330,9 @@
         "confidence": 4,
         "note": "Model margin is -3.6 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "DEN",
@@ -488,7 +492,9 @@
         "confidence": 4,
         "note": "Model margin is +3.0 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "SEA",
@@ -648,7 +654,9 @@
         "confidence": 3,
         "note": "Model margin is -1.6 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "ATL",
@@ -808,7 +816,9 @@
         "confidence": 2,
         "note": "Model margin is +0.6 points from the market line."
       },
-      "qb_watch": "ATL's starting QB in the most recent game (A.Dalton) differs from earlier this season (M.Penix) -- trailing stats may not reflect the current starter."
+      "qb_watch": "ATL's starting QB in the most recent game (A.Dalton) differs from earlier this season (M.Penix) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "BAL",
@@ -968,7 +978,9 @@
         "confidence": 3,
         "note": "Model margin is +1.9 points from the market line."
       },
-      "qb_watch": "CLE's starting QB in the most recent game (S.Sanders) differs from earlier this season (D.Watson) -- trailing stats may not reflect the current starter."
+      "qb_watch": "CLE's starting QB in the most recent game (S.Sanders) differs from earlier this season (D.Watson) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "IND",
@@ -1128,7 +1140,9 @@
         "confidence": 3,
         "note": "Model margin is -2.8 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "MIA",
@@ -1288,7 +1302,9 @@
         "confidence": 5,
         "note": "Model margin is +5.4 points from the market line."
       },
-      "qb_watch": "MIA's starting QB in the most recent game (M.Willis) differs from earlier this season (K.McCord) -- trailing stats may not reflect the current starter. LAC's starting QB in the most recent game (J.Herbert) differs from earlier this season (D.Uiagalelei) -- trailing stats may not reflect the current starter."
+      "qb_watch": "MIA's starting QB in the most recent game (M.Willis) differs from earlier this season (K.McCord) -- trailing stats may not reflect the current starter. LAC's starting QB in the most recent game (J.Herbert) differs from earlier this season (D.Uiagalelei) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "MIN",
@@ -1448,7 +1464,9 @@
         "confidence": 4,
         "note": "Model margin is -4.9 points from the market line."
       },
-      "qb_watch": "WAS's starting QB in the most recent game (J.Daniels) differs from earlier this season (M.Mariota) -- trailing stats may not reflect the current starter."
+      "qb_watch": "WAS's starting QB in the most recent game (J.Daniels) differs from earlier this season (M.Mariota) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "NO",
@@ -1608,7 +1626,9 @@
         "confidence": 2,
         "note": "Model margin is +0.6 points from the market line."
       },
-      "qb_watch": "NO's starting QB in the most recent game (S.Rattler) differs from earlier this season (T.Shough) -- trailing stats may not reflect the current starter. ARI's starting QB in the most recent game (C.Beck) differs from earlier this season (J.Johnson, K.Slovis) -- trailing stats may not reflect the current starter."
+      "qb_watch": "NO's starting QB in the most recent game (S.Rattler) differs from earlier this season (T.Shough) -- trailing stats may not reflect the current starter. ARI's starting QB in the most recent game (C.Beck) differs from earlier this season (J.Johnson, K.Slovis) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "NYJ",
@@ -1768,7 +1788,9 @@
         "confidence": 4,
         "note": "Model margin is -4.4 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "PIT",
@@ -1928,7 +1950,9 @@
         "confidence": 3,
         "note": "Model margin is +1.8 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "LV",
@@ -2088,7 +2112,9 @@
         "confidence": 3,
         "note": "Model margin is +1.5 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "KC",
@@ -2248,7 +2274,9 @@
         "confidence": 1,
         "note": "Model margin is +0.2 points from the market line."
       },
-      "qb_watch": "SF's starting QB in the most recent game (B.Purdy) differs from earlier this season (M.Jones) -- trailing stats may not reflect the current starter."
+      "qb_watch": "SF's starting QB in the most recent game (B.Purdy) differs from earlier this season (M.Jones) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "DAL",
@@ -2408,7 +2436,9 @@
         "confidence": 3,
         "note": "Model margin is -1.6 points from the market line."
       },
-      "qb_watch": "JAX's starting QB in the most recent game (Q.Ewers) differs from earlier this season (T.Lawrence) -- trailing stats may not reflect the current starter."
+      "qb_watch": "JAX's starting QB in the most recent game (Q.Ewers) differs from earlier this season (T.Lawrence) -- trailing stats may not reflect the current starter.",
+      "home_team_injuries": [],
+      "away_team_injuries": []
     },
     {
       "home_team": "DET",
@@ -2568,7 +2598,9 @@
         "confidence": 5,
         "note": "Model margin is +7.2 points from the market line."
       },
-      "qb_watch": null
+      "qb_watch": null,
+      "home_team_injuries": [],
+      "away_team_injuries": []
     }
   ]
 }
