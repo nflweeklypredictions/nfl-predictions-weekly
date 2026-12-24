@@ -169,8 +169,24 @@
         "note": "Model margin is +0.8 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Jonathan Jones (CB) listed as Questionable (Ankle)",
+        "Saquon Barkley (RB) listed as Out (Neck)",
+        "Riq Woolen (CB) listed as Out (Quadricep)",
+        "Jalen Carter (DT) listed as Questionable (Neck)",
+        "Byron Young (DT) listed as Out (Pectoral)",
+        "Kelee Ringo (CB) listed as Questionable (Hamstring)",
+        "Joe Milton III (QB) listed as Out (Ankle)",
+        "Will Shipley (RB) listed as Out (Abdomen)",
+        "Darius Cooper (WR) listed as Out (Knee)"
+      ],
+      "away_team_injuries": [
+        "Tommy Togiai (DT) listed as Out (Hip)",
+        "Ed Ingram (G) listed as Out (Ankle)",
+        "Henry To'oTo'o (LB) listed as Out (Hand, Shoulder)",
+        "Tank Dell (WR) listed as Questionable (Abdomen)",
+        "Marlin Klein (TE) listed as Out (Concussion)"
+      ]
     },
     {
       "home_team": "CHI",
