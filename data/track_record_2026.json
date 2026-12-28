@@ -2,7 +2,7 @@
   "season": 2026,
   "overall": {
     "correct": 155,
-    "total": 237
+    "total": 238
   },
   "weeks": {
     "1": {
@@ -35,7 +35,7 @@
     },
     "16": {
       "correct": 8,
-      "total": 13
+      "total": 14
     },
     "2": {
       "correct": 9,
@@ -85,7 +85,7 @@
     },
     "SF": {
       "correct": 11,
-      "total": 14
+      "total": 15
     },
     "CAR": {
       "correct": 10,
@@ -193,7 +193,7 @@
     },
     "KC": {
       "correct": 8,
-      "total": 14
+      "total": 15
     },
     "DEN": {
       "correct": 10,
@@ -201,7 +201,7 @@
     }
   },
   "ats_overall": {
-    "wins": 117,
+    "wins": 118,
     "losses": 111,
     "pushes": 9
   },
@@ -242,7 +242,7 @@
       "pushes": 0
     },
     "16": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "pushes": 1
     },
