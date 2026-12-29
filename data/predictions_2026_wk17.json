@@ -1,0 +1,2574 @@
+{
+  "season": 2026,
+  "week": 17,
+  "baseline": {
+    "mode": "blended",
+    "prior_season": 2025,
+    "current_season_games_through_week": 16,
+    "avg_current_season_games_played": 15.0,
+    "avg_weight_on_current_season": 0.789
+  },
+  "league_avg_ppg": 22.87,
+  "games": [
+    {
+      "home_team": "CIN",
+      "away_team": "BAL",
+      "kickoff": "2026-12-31",
+      "time_et": "20:15",
+      "location": "Home",
+      "home_win_prob": 75.6,
+      "away_win_prob": 24.4,
+      "home_score_est": 31.3,
+      "away_score_est": 23.1,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": 0.8393,
+          "favors": "home"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 1.5138,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.2819,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -1.0837,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.6465,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": 0.4591,
+          "favors": "home"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.4087,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.5691,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.3385,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.163,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.1575,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.2271,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": 8.5,
+        "total_line": 51.5,
+        "moneyline_home": -466.0,
+        "moneyline_away": 361.0,
+        "fair_odds_home": 79.1,
+        "fair_odds_away": 20.9
+      },
+      "home_stats": {
+        "ppg": 27.1269,
+        "papg": 23.935,
+        "off_epa_per_play": 0.0791,
+        "def_epa_per_play": 0.0443,
+        "epa_margin": 0.0348,
+        "turnover_margin": 7.2632,
+        "off_explosive_rate": 0.1342,
+        "def_explosive_rate": 0.1549,
+        "third_down_pct": 0.4671,
+        "redzone_td_rate": 0.2374,
+        "cpoe": 5.7523,
+        "sack_rate_allowed": 0.0526,
+        "int_rate": 0.0163
+      },
+      "away_stats": {
+        "ppg": 22.7771,
+        "papg": 25.2446,
+        "off_epa_per_play": -0.0111,
+        "def_epa_per_play": 0.0126,
+        "epa_margin": -0.0237,
+        "turnover_margin": -9.6842,
+        "off_explosive_rate": 0.1397,
+        "def_explosive_rate": 0.1137,
+        "third_down_pct": 0.3604,
+        "redzone_td_rate": 0.1949,
+        "cpoe": 0.7468,
+        "sack_rate_allowed": 0.0804,
+        "int_rate": 0.0208
+      },
+      "home_qb": {
+        "name": "Joe Burrow",
+        "rate": 91.0,
+        "note": "Missed 9 games in 2025 (turf toe surgery) -- trailing stats reflect a Burrow-less stretch."
+      },
+      "away_qb": {
+        "name": "Lamar Jackson",
+        "rate": 96.7,
+        "note": "Missed multiple games in 2025 to injury -- trailing stats understate a healthy Jackson."
+      },
+      "raw_model_home_wp": 75.6,
+      "raw_model_away_wp": 24.4,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 8.2,
+        "market_line": 8.5,
+        "edge_points": -0.3,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "BAL +8.5",
+        "confidence": 1,
+        "note": "Model margin is -0.3 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "ATL",
+      "away_team": "NO",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 44.5,
+      "away_win_prob": 55.5,
+      "home_score_est": 22.0,
+      "away_score_est": 23.6,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.6418,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.3291,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.2012,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 0.524,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.6445,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.1378,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.313,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.6294,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.2351,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.4739,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.0364,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.2541,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": -3.0,
+        "total_line": 44.5,
+        "moneyline_home": 134.0,
+        "moneyline_away": -159.0,
+        "fair_odds_home": 41.0,
+        "fair_odds_away": 59.0
+      },
+      "home_stats": {
+        "ppg": 18.6347,
+        "papg": 24.9659,
+        "off_epa_per_play": -0.0638,
+        "def_epa_per_play": 0.0381,
+        "epa_margin": -0.1018,
+        "turnover_margin": -8.0526,
+        "off_explosive_rate": 0.129,
+        "def_explosive_rate": 0.1327,
+        "third_down_pct": 0.3312,
+        "redzone_td_rate": 0.1884,
+        "cpoe": -5.4149,
+        "sack_rate_allowed": 0.0565,
+        "int_rate": 0.0343
+      },
+      "away_stats": {
+        "ppg": 22.3158,
+        "papg": 25.6378,
+        "off_epa_per_play": -0.0238,
+        "def_epa_per_play": 0.0111,
+        "epa_margin": -0.0349,
+        "turnover_margin": -4.3684,
+        "off_explosive_rate": 0.1085,
+        "def_explosive_rate": 0.1322,
+        "third_down_pct": 0.4376,
+        "redzone_td_rate": 0.2012,
+        "cpoe": 0.1209,
+        "sack_rate_allowed": 0.0759,
+        "int_rate": 0.0212
+      },
+      "home_qb": {
+        "name": "Cooper Rush",
+        "rate": null,
+        "note": "Chaotic QB situation: Michael Penix Jr. (ACL recovery) hasn't played, Tua Tagovailoa was named starter but suffered an oblique injury in practice, so Rush made the Week 1 start. Reports suggest the team wants Penix as starter once healthy (target: Week 2-3) -- treat this as unsettled and likely to change week to week."
+      },
+      "away_qb": {
+        "name": "Tyler Shough",
+        "rate": 88.7,
+        "note": "New starter after a rookie-year QB competition."
+      },
+      "raw_model_home_wp": 44.5,
+      "raw_model_away_wp": 55.5,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -1.6,
+        "market_line": -3.0,
+        "edge_points": 1.4,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "ATL +3.0",
+        "confidence": 2,
+        "note": "Model margin is +1.4 points from the market line."
+      },
+      "qb_watch": "ATL's starting QB in the most recent game (D.Jones) differs from earlier this season (A.Dalton) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "CAR",
+      "away_team": "SEA",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 51.9,
+      "away_win_prob": 48.1,
+      "home_score_est": 23.3,
+      "away_score_est": 22.7,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -1.0274,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 1.039,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.5518,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.4039,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.2816,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": 0.2135,
+          "favors": "home"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.2713,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.2103,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.0426,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.405,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.305,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.03,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": -3.0,
+        "total_line": 45.5,
+        "moneyline_home": 145.0,
+        "moneyline_away": -172.0,
+        "fair_odds_home": 39.2,
+        "fair_odds_away": 60.8
+      },
+      "home_stats": {
+        "ppg": 26.0619,
+        "papg": 24.7059,
+        "off_epa_per_play": 0.0587,
+        "def_epa_per_play": 0.0237,
+        "epa_margin": 0.035,
+        "turnover_margin": 11.4211,
+        "off_explosive_rate": 0.1407,
+        "def_explosive_rate": 0.1175,
+        "third_down_pct": 0.3773,
+        "redzone_td_rate": 0.2131,
+        "cpoe": 1.6126,
+        "sack_rate_allowed": 0.0716,
+        "int_rate": 0.014
+      },
+      "away_stats": {
+        "ppg": 24.8762,
+        "papg": 16.5108,
+        "off_epa_per_play": 0.0284,
+        "def_epa_per_play": -0.0768,
+        "epa_margin": 0.1051,
+        "turnover_margin": -0.2105,
+        "off_explosive_rate": 0.1302,
+        "def_explosive_rate": 0.0878,
+        "third_down_pct": 0.4238,
+        "redzone_td_rate": 0.1934,
+        "cpoe": 3.4626,
+        "sack_rate_allowed": 0.0751,
+        "int_rate": 0.0252
+      },
+      "home_qb": {
+        "name": "Bryce Young",
+        "rate": 87.9,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Sam Darnold",
+        "rate": 97.9,
+        "note": "Lost RB Kenneth Walker III (SB LX MVP) and OC Klint Kubiak (now Raiders HC)."
+      },
+      "raw_model_home_wp": 51.9,
+      "raw_model_away_wp": 48.1,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 0.6,
+        "market_line": -3.0,
+        "edge_points": 3.6,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "CAR +3.0",
+        "confidence": 4,
+        "note": "Model margin is +3.6 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "CLE",
+      "away_team": "IND",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 71.8,
+      "away_win_prob": 28.2,
+      "home_score_est": 24.0,
+      "away_score_est": 17.1,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": 0.5133,
+          "favors": "home"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 0.8556,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.3602,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.129,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.0912,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.2239,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.1809,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.4569,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.4861,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.648,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.558,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.1967,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": 4.5,
+        "total_line": 40.5,
+        "moneyline_home": -236.0,
+        "moneyline_away": 196.0,
+        "fair_odds_home": 67.5,
+        "fair_odds_away": 32.5
+      },
+      "home_stats": {
+        "ppg": 18.613,
+        "papg": 20.6409,
+        "off_epa_per_play": -0.0529,
+        "def_epa_per_play": -0.0318,
+        "epa_margin": -0.0212,
+        "turnover_margin": -3.8421,
+        "off_explosive_rate": 0.1086,
+        "def_explosive_rate": 0.1326,
+        "third_down_pct": 0.3539,
+        "redzone_td_rate": 0.1678,
+        "cpoe": -0.7878,
+        "sack_rate_allowed": 0.1015,
+        "int_rate": 0.015
+      },
+      "away_stats": {
+        "ppg": 21.8235,
+        "papg": 25.7337,
+        "off_epa_per_play": -0.0528,
+        "def_epa_per_play": 0.0307,
+        "epa_margin": -0.0836,
+        "turnover_margin": -13.4211,
+        "off_explosive_rate": 0.1157,
+        "def_explosive_rate": 0.135,
+        "third_down_pct": 0.3689,
+        "redzone_td_rate": 0.1885,
+        "cpoe": -4.8066,
+        "sack_rate_allowed": 0.0615,
+        "int_rate": 0.0329
+      },
+      "home_qb": {
+        "name": "Deshaun Watson / Shedeur Sanders",
+        "rate": 70.0,
+        "note": "Traded away Myles Garrett (their best defender) to the Rams this offseason."
+      },
+      "away_qb": {
+        "name": "Daniel Jones",
+        "rate": 92.6,
+        "note": "Tore his Achilles late in 2025 -- backups finished the season, dragging trailing stats down."
+      },
+      "raw_model_home_wp": 71.8,
+      "raw_model_away_wp": 28.2,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 6.9,
+        "market_line": 4.5,
+        "edge_points": 2.4,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "CLE -4.5",
+        "confidence": 3,
+        "note": "Model margin is +2.4 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "DAL",
+      "away_team": "NYG",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 61.4,
+      "away_win_prob": 38.6,
+      "home_score_est": 31.0,
+      "away_score_est": 27.5,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": 0.041,
+          "favors": "home"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.8039,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.0082,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.1825,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.3714,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.0534,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.4713,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.4591,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.4559,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.0949,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.0612,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.0843,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": 3.5,
+        "total_line": 53.5,
+        "moneyline_home": -177.0,
+        "moneyline_away": 150.0,
+        "fair_odds_home": 61.5,
+        "fair_odds_away": 38.5
+      },
+      "home_stats": {
+        "ppg": 28.5697,
+        "papg": 29.8545,
+        "off_epa_per_play": 0.1016,
+        "def_epa_per_play": 0.1282,
+        "epa_margin": -0.0266,
+        "turnover_margin": -7.8421,
+        "off_explosive_rate": 0.1181,
+        "def_explosive_rate": 0.1444,
+        "third_down_pct": 0.4434,
+        "redzone_td_rate": 0.215,
+        "cpoe": 1.3159,
+        "sack_rate_allowed": 0.0445,
+        "int_rate": 0.019
+      },
+      "away_stats": {
+        "ppg": 21.7709,
+        "papg": 23.5944,
+        "off_epa_per_play": 0.005,
+        "def_epa_per_play": 0.03,
+        "epa_margin": -0.025,
+        "turnover_margin": 1.1579,
+        "off_explosive_rate": 0.1205,
+        "def_explosive_rate": 0.1391,
+        "third_down_pct": 0.382,
+        "redzone_td_rate": 0.22,
+        "cpoe": -2.722,
+        "sack_rate_allowed": 0.0821,
+        "int_rate": 0.0217
+      },
+      "home_qb": {
+        "name": "Dak Prescott",
+        "rate": 98.2,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Jaxson Dart",
+        "rate": 88.0,
+        "note": null
+      },
+      "raw_model_home_wp": 61.4,
+      "raw_model_away_wp": 38.6,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 3.5,
+        "market_line": 3.5,
+        "edge_points": 0.0,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "DAL -3.5",
+        "confidence": 1,
+        "note": "Model margin is +0.0 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "JAX",
+      "away_team": "WAS",
+      "kickoff": "2027-01-02",
+      "time_et": "16:30",
+      "location": "Home",
+      "home_win_prob": 74.1,
+      "away_win_prob": 25.9,
+      "home_score_est": 26.4,
+      "away_score_est": 18.7,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": 2.0557,
+          "favors": "home"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.0423,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.1177,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 0.2921,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.3267,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.0611,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.4783,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.1892,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.2735,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.4011,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.0578,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.0059,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": 6.5,
+        "total_line": 45.5,
+        "moneyline_home": -288.0,
+        "moneyline_away": 236.0,
+        "fair_odds_home": 71.4,
+        "fair_odds_away": 28.6
+      },
+      "home_stats": {
+        "ppg": 27.2384,
+        "papg": 17.6873,
+        "off_epa_per_play": 0.0582,
+        "def_epa_per_play": -0.1012,
+        "epa_margin": 0.1594,
+        "turnover_margin": 7.4737,
+        "off_explosive_rate": 0.1321,
+        "def_explosive_rate": 0.1096,
+        "third_down_pct": 0.4138,
+        "redzone_td_rate": 0.1921,
+        "cpoe": -0.6157,
+        "sack_rate_allowed": 0.0522,
+        "int_rate": 0.0256
+      },
+      "away_stats": {
+        "ppg": 21.5139,
+        "papg": 23.3746,
+        "off_epa_per_play": 0.0102,
+        "def_epa_per_play": 0.0353,
+        "epa_margin": -0.0251,
+        "turnover_margin": 7.9474,
+        "off_explosive_rate": 0.1227,
+        "def_explosive_rate": 0.1116,
+        "third_down_pct": 0.3598,
+        "redzone_td_rate": 0.1977,
+        "cpoe": 1.0484,
+        "sack_rate_allowed": 0.0748,
+        "int_rate": 0.0146
+      },
+      "home_qb": {
+        "name": "Trevor Lawrence",
+        "rate": 91.1,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Jayden Daniels",
+        "rate": 85.5,
+        "note": "Missed 10 games in 2025 (knee/hamstring/elbow), shut down in December."
+      },
+      "raw_model_home_wp": 74.1,
+      "raw_model_away_wp": 25.9,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 7.7,
+        "market_line": 6.5,
+        "edge_points": 1.2,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "JAX -6.5",
+        "confidence": 2,
+        "note": "Model margin is +1.2 points from the market line."
+      },
+      "qb_watch": "JAX's starting QB in the most recent game (T.Lawrence) differs from earlier this season (Q.Ewers) -- trailing stats may not reflect the current starter. WAS's starting QB in the most recent game (J.Daniels) differs from earlier this season (M.Mariota) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "LAC",
+      "away_team": "KC",
+      "kickoff": "2027-01-02",
+      "time_et": "20:00",
+      "location": "Home",
+      "home_win_prob": 12.3,
+      "away_win_prob": 87.7,
+      "home_score_est": 12.9,
+      "away_score_est": 26.8,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -2.4866,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -1.039,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.7907,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -1.384,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.1227,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.4132,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.2939,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.3094,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.7164,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.3893,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.0966,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.3588,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": -7.5,
+        "total_line": 43.5,
+        "moneyline_home": 309.0,
+        "moneyline_away": -390.0,
+        "fair_odds_home": 23.5,
+        "fair_odds_away": 76.5
+      },
+      "home_stats": {
+        "ppg": 18.9783,
+        "papg": 24.7368,
+        "off_epa_per_play": -0.0847,
+        "def_epa_per_play": 0.0215,
+        "epa_margin": -0.1062,
+        "turnover_margin": -4.7368,
+        "off_explosive_rate": 0.1182,
+        "def_explosive_rate": 0.1404,
+        "third_down_pct": 0.3943,
+        "redzone_td_rate": 0.1661,
+        "cpoe": -3.0205,
+        "sack_rate_allowed": 0.1031,
+        "int_rate": 0.0282
+      },
+      "away_stats": {
+        "ppg": 23.3251,
+        "papg": 17.1146,
+        "off_epa_per_play": 0.0792,
+        "def_epa_per_play": -0.0688,
+        "epa_margin": 0.148,
+        "turnover_margin": 6.8947,
+        "off_explosive_rate": 0.1384,
+        "def_explosive_rate": 0.1028,
+        "third_down_pct": 0.4146,
+        "redzone_td_rate": 0.2044,
+        "cpoe": -0.2994,
+        "sack_rate_allowed": 0.0441,
+        "int_rate": 0.0175
+      },
+      "home_qb": {
+        "name": "Justin Herbert",
+        "rate": 89.8,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Patrick Mahomes",
+        "rate": 86.6,
+        "note": "Tore ACL/LCL Dec. 2025, missed the rest of the season -- trailing stats don't reflect a healthy Mahomes."
+      },
+      "raw_model_home_wp": 12.3,
+      "raw_model_away_wp": 87.7,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -13.9,
+        "market_line": -7.5,
+        "edge_points": -6.4,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "KC -7.5",
+        "confidence": 5,
+        "note": "Model margin is -6.4 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "MIA",
+      "away_team": "BUF",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 13.9,
+      "away_win_prob": 86.1,
+      "home_score_est": 18.2,
+      "away_score_est": 31.2,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -3.0545,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.0282,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.6554,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.4965,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.8969,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.4779,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.9009,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.7277,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.3684,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.0394,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.0526,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.2357,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": -16.5,
+        "total_line": 43.5,
+        "moneyline_home": 910.0,
+        "moneyline_away": -1600.0,
+        "fair_odds_home": 9.5,
+        "fair_odds_away": 90.5
+      },
+      "home_stats": {
+        "ppg": 16.3498,
+        "papg": 25.935,
+        "off_epa_per_play": -0.077,
+        "def_epa_per_play": 0.0821,
+        "epa_margin": -0.1591,
+        "turnover_margin": -3.6316,
+        "off_explosive_rate": 0.1215,
+        "def_explosive_rate": 0.1287,
+        "third_down_pct": 0.3254,
+        "redzone_td_rate": 0.1636,
+        "cpoe": -4.3046,
+        "sack_rate_allowed": 0.0942,
+        "int_rate": 0.0253
+      },
+      "away_stats": {
+        "ppg": 29.5356,
+        "papg": 21.8359,
+        "off_epa_per_play": 0.1259,
+        "def_epa_per_play": 0.0163,
+        "epa_margin": 0.1096,
+        "turnover_margin": -3.3158,
+        "off_explosive_rate": 0.1492,
+        "def_explosive_rate": 0.1385,
+        "third_down_pct": 0.4735,
+        "redzone_td_rate": 0.2078,
+        "cpoe": 2.0957,
+        "sack_rate_allowed": 0.0638,
+        "int_rate": 0.0264
+      },
+      "home_qb": {
+        "name": "Malik Willis",
+        "rate": 87.3,
+        "note": "New starter -- Tua Tagovailoa signed with Atlanta this offseason."
+      },
+      "away_qb": {
+        "name": "Josh Allen",
+        "rate": 104.6,
+        "note": null
+      },
+      "raw_model_home_wp": 13.9,
+      "raw_model_away_wp": 86.1,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -13.0,
+        "market_line": -16.5,
+        "edge_points": 3.5,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "MIA +16.5",
+        "confidence": 4,
+        "note": "Model margin is +3.5 points from the market line."
+      },
+      "qb_watch": "MIA's starting QB in the most recent game (M.Willis) differs from earlier this season (K.McCord) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "NE",
+      "away_team": "DEN",
+      "kickoff": "2027-01-03",
+      "time_et": "20:20",
+      "location": "Home",
+      "home_win_prob": 47.2,
+      "away_win_prob": 52.8,
+      "home_score_est": 21.4,
+      "away_score_est": 22.3,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.287,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.456,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.0605,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 0.1092,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.2007,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.2657,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.2087,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.5554,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.645,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.3376,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.1196,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.1191,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": -3.0,
+        "total_line": 38.5,
+        "moneyline_home": 129.0,
+        "moneyline_away": -153.0,
+        "fair_odds_home": 41.9,
+        "fair_odds_away": 58.1
+      },
+      "home_stats": {
+        "ppg": 22.5944,
+        "papg": 21.8576,
+        "off_epa_per_play": 0.0306,
+        "def_epa_per_play": 0.0121,
+        "epa_margin": 0.0185,
+        "turnover_margin": -3.3158,
+        "off_explosive_rate": 0.1308,
+        "def_explosive_rate": 0.1335,
+        "third_down_pct": 0.4058,
+        "redzone_td_rate": 0.209,
+        "cpoe": 4.7921,
+        "sack_rate_allowed": 0.0885,
+        "int_rate": 0.0275
+      },
+      "away_stats": {
+        "ppg": 23.7554,
+        "papg": 20.8514,
+        "off_epa_per_play": 0.0183,
+        "def_epa_per_play": -0.0163,
+        "epa_margin": 0.0346,
+        "turnover_margin": 1.7895,
+        "off_explosive_rate": 0.109,
+        "def_explosive_rate": 0.1134,
+        "third_down_pct": 0.3727,
+        "redzone_td_rate": 0.2336,
+        "cpoe": -0.0927,
+        "sack_rate_allowed": 0.0353,
+        "int_rate": 0.0182
+      },
+      "home_qb": {
+        "name": "Drake Maye",
+        "rate": 113.0,
+        "note": "Traded for A.J. Brown, added Romeo Doubs, rebuilt interior O-line."
+      },
+      "away_qb": {
+        "name": "Bo Nix",
+        "rate": 87.7,
+        "note": "Returning from offseason ankle surgery."
+      },
+      "raw_model_home_wp": 47.2,
+      "raw_model_away_wp": 52.8,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -0.9,
+        "market_line": -3.0,
+        "edge_points": 2.1,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "NE +3.0",
+        "confidence": 3,
+        "note": "Model margin is +2.1 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "NYJ",
+      "away_team": "MIN",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 52.0,
+      "away_win_prob": 48.0,
+      "home_score_est": 18.4,
+      "away_score_est": 17.8,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.6281,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.3526,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.1112,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 0.1041,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.014,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.5238,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.2191,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.3566,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.0337,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.58,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.4489,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.0656,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": -4.5,
+        "total_line": 37.5,
+        "moneyline_home": 173.0,
+        "moneyline_away": -207.0,
+        "fair_odds_home": 35.2,
+        "fair_odds_away": 64.8
+      },
+      "home_stats": {
+        "ppg": 21.3467,
+        "papg": 23.4923,
+        "off_epa_per_play": -0.0052,
+        "def_epa_per_play": 0.0376,
+        "epa_margin": -0.0427,
+        "turnover_margin": -2.8421,
+        "off_explosive_rate": 0.1287,
+        "def_explosive_rate": 0.1171,
+        "third_down_pct": 0.3633,
+        "redzone_td_rate": 0.1398,
+        "cpoe": 2.4812,
+        "sack_rate_allowed": 0.0868,
+        "int_rate": 0.0129
+      },
+      "away_stats": {
+        "ppg": 19.418,
+        "papg": 17.0186,
+        "off_epa_per_play": -0.0658,
+        "def_epa_per_play": -0.0616,
+        "epa_margin": -0.0042,
+        "turnover_margin": 1.1053,
+        "off_explosive_rate": 0.1267,
+        "def_explosive_rate": 0.1194,
+        "third_down_pct": 0.361,
+        "redzone_td_rate": 0.1883,
+        "cpoe": -0.6553,
+        "sack_rate_allowed": 0.084,
+        "int_rate": 0.0289
+      },
+      "home_qb": {
+        "name": "Justin Fields",
+        "rate": 75.0,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Kyler Murray",
+        "rate": 75.3,
+        "note": "New starter -- signed after Arizona cut him, winning the job over J.J. McCarthy."
+      },
+      "raw_model_home_wp": 52.0,
+      "raw_model_away_wp": 48.0,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 0.6,
+        "market_line": -4.5,
+        "edge_points": 5.1,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "NYJ +4.5",
+        "confidence": 5,
+        "note": "Model margin is +5.1 points from the market line."
+      },
+      "qb_watch": "NYJ's starting QB in the most recent game (C.Klubnik) differs from earlier this season (G.Smith) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "TB",
+      "away_team": "LA",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 35.7,
+      "away_win_prob": 64.3,
+      "home_score_est": 19.6,
+      "away_score_est": 24.0,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.9644,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 0.3808,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.5998,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.9012,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.0505,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.3846,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.3009,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.1804,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.5545,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.0497,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.195,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.0797,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": -3.5,
+        "total_line": 40.5,
+        "moneyline_home": 160.0,
+        "moneyline_away": -191.0,
+        "fair_odds_home": 36.9,
+        "fair_odds_away": 63.1
+      },
+      "home_stats": {
+        "ppg": 22.7059,
+        "papg": 22.5635,
+        "off_epa_per_play": -0.0231,
+        "def_epa_per_play": -0.0363,
+        "epa_margin": 0.0132,
+        "turnover_margin": 5.0,
+        "off_explosive_rate": 0.112,
+        "def_explosive_rate": 0.1292,
+        "third_down_pct": 0.4171,
+        "redzone_td_rate": 0.1809,
+        "cpoe": -1.0089,
+        "sack_rate_allowed": 0.0866,
+        "int_rate": 0.0257
+      },
+      "away_stats": {
+        "ppg": 24.257,
+        "papg": 19.3901,
+        "off_epa_per_play": 0.0718,
+        "def_epa_per_play": -0.0387,
+        "epa_margin": 0.1104,
+        "turnover_margin": 0.7368,
+        "off_explosive_rate": 0.1311,
+        "def_explosive_rate": 0.1115,
+        "third_down_pct": 0.4254,
+        "redzone_td_rate": 0.2165,
+        "cpoe": 0.5775,
+        "sack_rate_allowed": 0.0409,
+        "int_rate": 0.0243
+      },
+      "home_qb": {
+        "name": "Baker Mayfield",
+        "rate": 89.9,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Matthew Stafford",
+        "rate": 109.0,
+        "note": "Defense added Myles Garrett + Trent McDuffie by trade; Aaron Donald returned from retirement."
+      },
+      "raw_model_home_wp": 35.7,
+      "raw_model_away_wp": 64.3,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -4.4,
+        "market_line": -3.5,
+        "edge_points": -0.9,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "LA -3.5",
+        "confidence": 2,
+        "note": "Model margin is -0.9 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "TEN",
+      "away_team": "PIT",
+      "kickoff": "2027-01-03",
+      "time_et": "13:00",
+      "location": "Home",
+      "home_win_prob": 32.7,
+      "away_win_prob": 67.3,
+      "home_score_est": 17.3,
+      "away_score_est": 22.7,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -1.5624,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.8698,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.5068,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -1.0459,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.0328,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": 0.475,
+          "favors": "home"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.0296,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.1531,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.0914,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": 0.31,
+          "favors": "home"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.4884,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.2023,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": -1.5,
+        "total_line": 37.5,
+        "moneyline_home": 104.0,
+        "moneyline_away": -123.0,
+        "fair_odds_home": 47.1,
+        "fair_odds_away": 52.9
+      },
+      "home_stats": {
+        "ppg": 19.2012,
+        "papg": 27.3932,
+        "off_epa_per_play": -0.0421,
+        "def_epa_per_play": 0.0977,
+        "epa_margin": -0.1399,
+        "turnover_margin": -2.4737,
+        "off_explosive_rate": 0.103,
+        "def_explosive_rate": 0.1428,
+        "third_down_pct": 0.3772,
+        "redzone_td_rate": 0.1847,
+        "cpoe": 0.2212,
+        "sack_rate_allowed": 0.0713,
+        "int_rate": 0.0132
+      },
+      "away_stats": {
+        "ppg": 19.7585,
+        "papg": 19.1084,
+        "off_epa_per_play": -0.0477,
+        "def_epa_per_play": -0.0453,
+        "epa_margin": -0.0024,
+        "turnover_margin": 7.2632,
+        "off_explosive_rate": 0.1085,
+        "def_explosive_rate": 0.1033,
+        "third_down_pct": 0.3717,
+        "redzone_td_rate": 0.1407,
+        "cpoe": -1.1257,
+        "sack_rate_allowed": 0.0637,
+        "int_rate": 0.0217
+      },
+      "home_qb": {
+        "name": "Cam Ward",
+        "rate": 78.4,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Aaron Rodgers",
+        "rate": 93.8,
+        "note": null
+      },
+      "raw_model_home_wp": 32.7,
+      "raw_model_away_wp": 67.3,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -5.4,
+        "market_line": -1.5,
+        "edge_points": -3.9,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "PIT -1.5",
+        "confidence": 4,
+        "note": "Model margin is -3.9 points from the market line."
+      },
+      "qb_watch": "PIT's starting QB in the most recent game (W.Howard) differs from earlier this season (M.Rudolph) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "ARI",
+      "away_team": "LV",
+      "kickoff": "2027-01-03",
+      "time_et": "16:05",
+      "location": "Home",
+      "home_win_prob": 33.7,
+      "away_win_prob": 66.3,
+      "home_score_est": 23.6,
+      "away_score_est": 28.6,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.7573,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -1.3164,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.0056,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -0.6185,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": -0.1604,
+          "favors": "away"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.1708,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.113,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": -0.0338,
+          "favors": "away"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.1206,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.307,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.0888,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": -0.2099,
+          "favors": "away"
+        }
+      ],
+      "market": {
+        "spread_line": -5.5,
+        "total_line": 46.5,
+        "moneyline_home": 230.0,
+        "moneyline_away": -281.0,
+        "fair_odds_home": 29.1,
+        "fair_odds_away": 70.9
+      },
+      "home_stats": {
+        "ppg": 18.9752,
+        "papg": 30.4644,
+        "off_epa_per_play": -0.0602,
+        "def_epa_per_play": 0.1005,
+        "epa_margin": -0.1606,
+        "turnover_margin": -10.6842,
+        "off_explosive_rate": 0.0968,
+        "def_explosive_rate": 0.1368,
+        "third_down_pct": 0.3759,
+        "redzone_td_rate": 0.1473,
+        "cpoe": -1.5009,
+        "sack_rate_allowed": 0.0727,
+        "int_rate": 0.0295
+      },
+      "away_stats": {
+        "ppg": 21.6687,
+        "papg": 27.5604,
+        "off_epa_per_play": -0.0377,
+        "def_epa_per_play": 0.0784,
+        "epa_margin": -0.1162,
+        "turnover_margin": 4.0526,
+        "off_explosive_rate": 0.1254,
+        "def_explosive_rate": 0.1423,
+        "third_down_pct": 0.4024,
+        "redzone_td_rate": 0.1631,
+        "cpoe": -1.2038,
+        "sack_rate_allowed": 0.0826,
+        "int_rate": 0.021
+      },
+      "home_qb": {
+        "name": "Jacoby Brissett",
+        "rate": 78.2,
+        "note": "Kyler Murray cut for the season (foot); Brissett starts under new HC Mike LaFleur."
+      },
+      "away_qb": {
+        "name": "Kirk Cousins",
+        "rate": 81.5,
+        "note": "New starter (signed in 2026) and new HC Klint Kubiak -- 2025 stats are the prior regime's."
+      },
+      "raw_model_home_wp": 33.7,
+      "raw_model_away_wp": 66.3,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -5.0,
+        "market_line": -5.5,
+        "edge_points": 0.5,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "ARI +5.5",
+        "confidence": 2,
+        "note": "Model margin is +0.5 points from the market line."
+      },
+      "qb_watch": "ARI's starting QB in the most recent game (C.Beck) differs from earlier this season (K.Slovis) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "CHI",
+      "away_team": "DET",
+      "kickoff": "2027-01-03",
+      "time_et": "16:25",
+      "location": "Home",
+      "home_win_prob": 39.7,
+      "away_win_prob": 60.3,
+      "home_score_est": 25.2,
+      "away_score_est": 28.3,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.1612,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": -0.1551,
+          "favors": "away"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": -0.5865,
+          "favors": "away"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": -1.1709,
+          "favors": "away"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.2163,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.3852,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": -0.1374,
+          "favors": "away"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.062,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.0308,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.3016,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": -0.0568,
+          "favors": "away"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.0253,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": 4.5,
+        "total_line": 49.5,
+        "moneyline_home": -208.0,
+        "moneyline_away": 174.0,
+        "fair_odds_home": 64.9,
+        "fair_odds_away": 35.1
+      },
+      "home_stats": {
+        "ppg": 26.8297,
+        "papg": 21.8235,
+        "off_epa_per_play": 0.0542,
+        "def_epa_per_play": -0.0087,
+        "epa_margin": 0.0629,
+        "turnover_margin": 2.2632,
+        "off_explosive_rate": 0.1256,
+        "def_explosive_rate": 0.1378,
+        "third_down_pct": 0.4362,
+        "redzone_td_rate": 0.1794,
+        "cpoe": 2.0299,
+        "sack_rate_allowed": 0.0612,
+        "int_rate": 0.0186
+      },
+      "away_stats": {
+        "ppg": 27.9567,
+        "papg": 22.4303,
+        "off_epa_per_play": 0.1047,
+        "def_epa_per_play": 0.021,
+        "epa_margin": 0.0837,
+        "turnover_margin": 4.0,
+        "off_explosive_rate": 0.1532,
+        "def_explosive_rate": 0.118,
+        "third_down_pct": 0.4004,
+        "redzone_td_rate": 0.215,
+        "cpoe": 1.485,
+        "sack_rate_allowed": 0.0587,
+        "int_rate": 0.0103
+      },
+      "home_qb": {
+        "name": "Caleb Williams",
+        "rate": 90.7,
+        "note": null
+      },
+      "away_qb": {
+        "name": "Jared Goff",
+        "rate": 105.5,
+        "note": "New OC (Drew Petzing) and a rebuilt O-line (Sewell to LT)."
+      },
+      "raw_model_home_wp": 39.7,
+      "raw_model_away_wp": 60.3,
+      "context": null,
+      "spread_pick": {
+        "our_margin": -3.1,
+        "market_line": 4.5,
+        "edge_points": -7.6,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "DET +4.5",
+        "confidence": 5,
+        "note": "Model margin is -7.6 points from the market line."
+      },
+      "qb_watch": null
+    },
+    {
+      "home_team": "SF",
+      "away_team": "PHI",
+      "kickoff": "2027-01-03",
+      "time_et": "16:25",
+      "location": "Home",
+      "home_win_prob": 90.0,
+      "away_win_prob": 10.0,
+      "home_score_est": 31.4,
+      "away_score_est": 16.2,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": 2.7038,
+          "favors": "home"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 0.898,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.8212,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 1.1129,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.963,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": 0.3004,
+          "favors": "home"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.7252,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.776,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": 0.5012,
+          "favors": "home"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.0292,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.0487,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.26,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": 16.5,
+        "total_line": 40.5,
+        "moneyline_home": -1680.0,
+        "moneyline_away": 930.0,
+        "fair_odds_home": 90.7,
+        "fair_odds_away": 9.3
+      },
+      "home_stats": {
+        "ppg": 28.3591,
+        "papg": 20.3313,
+        "off_epa_per_play": 0.1421,
+        "def_epa_per_play": -0.0187,
+        "epa_margin": 0.1608,
+        "turnover_margin": 6.2105,
+        "off_explosive_rate": 0.1457,
+        "def_explosive_rate": 0.1039,
+        "third_down_pct": 0.5015,
+        "redzone_td_rate": 0.24,
+        "cpoe": 4.7204,
+        "sack_rate_allowed": 0.0489,
+        "int_rate": 0.0204
+      },
+      "away_stats": {
+        "ppg": 19.1146,
+        "papg": 24.1827,
+        "off_epa_per_play": -0.0688,
+        "def_epa_per_play": 0.0454,
+        "epa_margin": -0.1142,
+        "turnover_margin": -3.8421,
+        "off_explosive_rate": 0.1171,
+        "def_explosive_rate": 0.1201,
+        "third_down_pct": 0.3425,
+        "redzone_td_rate": 0.2122,
+        "cpoe": -2.1046,
+        "sack_rate_allowed": 0.0901,
+        "int_rate": 0.0196
+      },
+      "home_qb": {
+        "name": "Brock Purdy",
+        "rate": 98.8,
+        "note": "TE Kittle, DE Bosa, WR Mike Evans all working back from injuries."
+      },
+      "away_qb": {
+        "name": "Jalen Hurts",
+        "rate": 96.3,
+        "note": null
+      },
+      "raw_model_home_wp": 90.0,
+      "raw_model_away_wp": 10.0,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 15.2,
+        "market_line": 16.5,
+        "edge_points": -1.3,
+        "pick_home": false
+      },
+      "bet": {
+        "pick": "PHI +16.5",
+        "confidence": 2,
+        "note": "Model margin is -1.3 points from the market line."
+      },
+      "qb_watch": "PHI's starting QB in the most recent game (T.McKee) differs from earlier this season (J.Milton) -- trailing stats may not reflect the current starter."
+    },
+    {
+      "home_team": "GB",
+      "away_team": "HOU",
+      "kickoff": "2027-01-04",
+      "time_et": "20:15",
+      "location": "Home",
+      "home_win_prob": 67.3,
+      "away_win_prob": 32.7,
+      "home_score_est": 24.2,
+      "away_score_est": 18.9,
+      "feature_breakdown": [
+        {
+          "key": "strength",
+          "label": "Strength Composite (Point Diff + EPA Margin)",
+          "weight": 1.0,
+          "weighted_diff": -0.0623,
+          "favors": "away"
+        },
+        {
+          "key": "turnover",
+          "label": "Turnover Margin",
+          "weight": 0.55,
+          "weighted_diff": 0.1222,
+          "favors": "home"
+        },
+        {
+          "key": "ypp",
+          "label": "Yards per Play Margin",
+          "weight": 0.3,
+          "weighted_diff": 0.3067,
+          "favors": "home"
+        },
+        {
+          "key": "explosive",
+          "label": "Explosive Play Rate",
+          "weight": 0.35,
+          "weighted_diff": 0.8124,
+          "favors": "home"
+        },
+        {
+          "key": "third_down",
+          "label": "Third Down Conversion %",
+          "weight": 0.25,
+          "weighted_diff": 0.0969,
+          "favors": "home"
+        },
+        {
+          "key": "redzone",
+          "label": "Red Zone TD Rate",
+          "weight": 0.28,
+          "weighted_diff": -0.0259,
+          "favors": "away"
+        },
+        {
+          "key": "redzone_trips",
+          "label": "Red Zone Trips / Game",
+          "weight": 0.25,
+          "weighted_diff": 0.2278,
+          "favors": "home"
+        },
+        {
+          "key": "cpoe",
+          "label": "Completion % Over Expected",
+          "weight": 0.3,
+          "weighted_diff": 0.215,
+          "favors": "home"
+        },
+        {
+          "key": "sack_protect",
+          "label": "Pass Protection (Sack Rate Allowed)",
+          "weight": 0.22,
+          "weighted_diff": -0.0627,
+          "favors": "away"
+        },
+        {
+          "key": "ball_security",
+          "label": "Ball Security (INT Rate)",
+          "weight": 0.22,
+          "weighted_diff": -0.2049,
+          "favors": "away"
+        },
+        {
+          "key": "havoc",
+          "label": "Havoc Rate (Defensive Disruption)",
+          "weight": 0.15,
+          "weighted_diff": 0.1014,
+          "favors": "home"
+        },
+        {
+          "key": "yac",
+          "label": "Yards After Catch",
+          "weight": 0.12,
+          "weighted_diff": 0.1504,
+          "favors": "home"
+        }
+      ],
+      "market": {
+        "spread_line": 3.5,
+        "total_line": 41.5,
+        "moneyline_home": -168.0,
+        "moneyline_away": 141.0,
+        "fair_odds_home": 60.2,
+        "fair_odds_away": 39.8
+      },
+      "home_stats": {
+        "ppg": 23.5789,
+        "papg": 22.0898,
+        "off_epa_per_play": 0.0556,
+        "def_epa_per_play": -0.0034,
+        "epa_margin": 0.059,
+        "turnover_margin": 4.5263,
+        "off_explosive_rate": 0.1321,
+        "def_explosive_rate": 0.1108,
+        "third_down_pct": 0.4128,
+        "redzone_td_rate": 0.1977,
+        "cpoe": 1.8658,
+        "sack_rate_allowed": 0.0561,
+        "int_rate": 0.0195
+      },
+      "away_stats": {
+        "ppg": 22.9505,
+        "papg": 19.9164,
+        "off_epa_per_play": 0.007,
+        "def_epa_per_play": -0.0374,
+        "epa_margin": 0.0444,
+        "turnover_margin": 3.1579,
+        "off_explosive_rate": 0.117,
+        "def_explosive_rate": 0.1292,
+        "third_down_pct": 0.3968,
+        "redzone_td_rate": 0.2001,
+        "cpoe": -0.0253,
+        "sack_rate_allowed": 0.051,
+        "int_rate": 0.0138
+      },
+      "home_qb": {
+        "name": "Jordan Love",
+        "rate": 102.5,
+        "note": null
+      },
+      "away_qb": {
+        "name": "C.J. Stroud",
+        "rate": 89.8,
+        "note": null
+      },
+      "raw_model_home_wp": 67.3,
+      "raw_model_away_wp": 32.7,
+      "context": null,
+      "spread_pick": {
+        "our_margin": 5.3,
+        "market_line": 3.5,
+        "edge_points": 1.8,
+        "pick_home": true
+      },
+      "bet": {
+        "pick": "GB -3.5",
+        "confidence": 3,
+        "note": "Model margin is +1.8 points from the market line."
+      },
+      "qb_watch": null
+    }
+  ]
+}
