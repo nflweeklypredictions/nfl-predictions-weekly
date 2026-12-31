@@ -169,8 +169,19 @@
         "note": "Model margin is -0.3 points from the market line."
       },
       "qb_watch": null,
-      "home_team_injuries": [],
-      "away_team_injuries": []
+      "home_team_injuries": [
+        "Dalton Risner (G) listed as Out (Illness, Knee)",
+        "Daxton Hill (CB) listed as Out (Concussion)",
+        "Swayze Bozeman (LB) listed as Out (Neck)",
+        "Cedric Johnson (DE) listed as Out (Shoulder)",
+        "Shemar Stewart (DE) listed as Out (Knee)"
+      ],
+      "away_team_injuries": [
+        "Ronnie Stanley (T) listed as Out (Ankle)",
+        "Marlon Humphrey (CB) listed as Out (Stinger)",
+        "Chidobe Awuzie (CB) listed as Out (Neck)",
+        "Kyle Hamilton (S) listed as Out (Groin)"
+      ]
     },
     {
       "home_team": "ATL",
